@@ -12,6 +12,7 @@
 git clone https://github.com/red/VScode-extension
 cd VScode-extension
 npm install
+code .
 ```
 
 ## Debugging the extension
