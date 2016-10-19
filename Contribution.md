@@ -4,7 +4,7 @@
 
 ## Prerequisites
 1. Node.js
-2. Python v2.6 or later (required only for testing the extension and running unit tests)
+2. Red Console (required only for testing the extension)
 3. Windows, OS X or Linux
 
 ## Setup
