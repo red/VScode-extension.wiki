@@ -16,4 +16,4 @@ code .
 ```
 
 ## Debugging the extension
-Finishing above steps, we can start debugging. From there use the "Launch Extension" launch option. 
+Finishing above steps, we can start debugging. Press <kbd>F5</kbd> or use the "Launch Extension" launch option in debug view. 
