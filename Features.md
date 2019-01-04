@@ -10,7 +10,7 @@
    - [ ] Step through code ("Step in", "Step out", "Continue")
    - [ ] Add/remove breakpoints
    - [ ] Local variables and arguments
-* Snippets
-   - [ ] either block 
+* Snippets 
+   * ??
 * Linting
-   ??
+   * ??
