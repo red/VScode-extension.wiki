@@ -18,7 +18,7 @@ code .
 ## Debugging the extension
 Finishing above steps, we can start debugging. Press <kbd>F5</kbd> or use the "Launch Extension" launch option in debug view. 
 
-## Debug `redlangserver`
+## Debug `redlangserver` (the code use git submodule to put repo to server folder)
 
 * if you need use cli console from source code, please not add `-d` flag (there're should not any print info), compile like this `do/args %red.r "-r environment/console/cli/console.red"`, then put it to `C:\ProgramData\Red\`, the console name also should changed like this `console-2020-8-14-22474.exe`. The extension will use the latest version.
 
